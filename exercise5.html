@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 5 - School Website</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .container {
+      margin: 20px auto;
+      padding: 20px;
+      border: 2px solid #444;
+      border-radius: 8px;
+      background: #f0f0f0;
+    }
+    table {
+      border-collapse: collapse;
+      margin: 20px auto;
+      width: 80%;
+    }
+    table, th, td {
+      border: 1px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+    th { background: #ddd; }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Back to Index</a></li>
+    </ul>
+  </nav>
+
+  <h1>Exercise 5: School Website Design</h1>
+
+  <div class="container">
+    <h2>1. Advising the School</h2>
+    <p>To maintain quality control, the school should use a centralized CSS file. All instructors update only content, not design.</p>
+  </div>
+
+  <div class="container">
+    <h2>2. Explaining the Process</h2>
+    <p>Using an external stylesheet ensures consistency and saves time. Teachers should only edit text inside predefined containers.</p>
+  </div>
+
+  <div class="container">
+    <h2>3. Exploring HTML Tags and Styles</h2>
+    <p>Common tags: &lt;div&gt;, &lt;p&gt;, &lt;h1&gt;, &lt;table&gt;, &lt;tr&gt;, &lt;td&gt; <br>
+    Common styles: font-family, background-color, margin, padding, border, text-align</p>
+  </div>
+
+  <div class="container">
+    <h2>5. Interactive Timetable</h2>
+    <h3>Team of 4 - Weekly Schedule</h3>
+    <table>
+      <tr>
+        <th>Time</th>
+        <th>Monday</th>
+        <th>Tuesday</th>
+        <th>Wednesday</th>
+        <th>Thursday</th>
+        <th>Friday</th>
+      </tr>
+      <tr>
+        <td rowspan="2">9am - 11am</td>
+        <td colspan="2">Assignments</td>
+        <td>Exam Prep</td>
+        <td colspan="2">Classes</td>
+      </tr>
+      <tr>
+        <td>Math</td>
+        <td>Science</td>
+        <td colspan="3">Project Work</td>
+      </tr>
+      <tr>
+        <td>11am - 1pm</td>
+        <td colspan="5">Team Study</td>
+      </tr>
+      <tr>
+        <td>2pm - 5pm</td>
+        <td>CS</td>
+        <td>Art</td>
+        <td>Physics</td>
+        <td>Chemistry</td>
+        <td>Review</td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>
